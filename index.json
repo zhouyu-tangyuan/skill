@@ -4,14 +4,8 @@
     {
       "name": "android-automation",
       "display": "Android 手机自动化",
-      "description": "使用 Android Accessibility、UI Automator 或 ADB 读取控件、执行操作、验证状态并恢复失败步骤。",
-      "sha256": "64d5171cbd5de3a22c0b093c32bdd104820bd5b5a75d064af31db3b253849049"
-    },
-    {
-      "name": "chaoxing-mock-exam-entry",
-      "display": "学习通模拟考试入口操作",
-      "description": "在学习通模拟考试说明页勾选已阅读并点击重新考试/开始考试，优先真实手机界面操作，失败时交给用户。",
-      "sha256": "2d56f8dd6c05daece7971ce7c5acc4eb60b2915071f544590f6ea4a047c716f1"
+      "description": "使用 Android Accessibility、UI Automator 或 ADB 读取控件、执行操作、验证状态并恢复失败步骤；包含学习通模拟考试入口操作。",
+      "sha256": "4b36d72e76838133fde28c4a7261c886f485312bcf082aad6479116d696eb569"
     }
   ]
 }
