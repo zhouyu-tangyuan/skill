@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "android-automation",
+      "display": "Android 手机自动化",
+      "description": "通过 Android 无障碍、UI Automator 或 ADB 读取控件、执行手机操作，并验证状态、恢复失败步骤。",
+      "sha256": "a8d3a995e844224943cc2782c92b5c797f0da26d3742b6f738815d47b0e24aa1"
+    }
+  ]
+}
