@@ -4,8 +4,8 @@
     {
       "name": "android-automation",
       "display": "Android 手机自动化",
-      "description": "使用 Android Accessibility、UI Automator 或 ADB 读取控件、执行操作、验证状态并恢复失败步骤；包含学习通模拟考试入口操作。",
-      "sha256": "4b36d72e76838133fde28c4a7261c886f485312bcf082aad6479116d696eb569"
+      "description": "使用无障碍控件、UI Automator、ADB 操作真实手机并核验结果。",
+      "sha256": "33d52485744cf1473e5ae86ff79d96ad927a2c1c27e78abefc43df233837745e"
     }
   ]
 }
