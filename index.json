@@ -6,6 +6,12 @@
       "display": "Android 手机自动化",
       "description": "使用无障碍控件、UI Automator、ADB 操作真实手机并核验结果。",
       "sha256": "33d52485744cf1473e5ae86ff79d96ad927a2c1c27e78abefc43df233837745e"
+    },
+    {
+      "name": "android-current-page-qa",
+      "display": "当前页面自动答题",
+      "description": "从真实 Android 手机当前已打开的练习或模拟考试题目页面开始，使用控件树读取当前题、调用模型判断并执行选择与状态核验。",
+      "sha256": "9da4a14103ddd971792a6d6f47d12f918b33ecfa6add94359a28617e7fe7d870"
     }
   ]
 }
